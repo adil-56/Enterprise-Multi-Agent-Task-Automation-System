@@ -1,7 +1,7 @@
 import os
 from langchain_community.document_loaders import PyPDFLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-from backend.rag.vector_store import get_vector_store
+from rag.vector_store import get_vector_store
 
 def ingest_pdf(file_path: str, filename: str):
     # Load document

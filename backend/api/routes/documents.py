@@ -4,11 +4,11 @@ from fastapi import APIRouter, Depends, HTTPException, UploadFile, File
 from sqlalchemy.orm import Session
 from typing import List
 
-from backend.db.database import get_db
-from backend.db.models import Document, User
-from backend.schemas.document import DocumentResponse
-from backend.rag.loader import ingest_pdf
-from backend.api.routes.tasks import get_current_user
+from db.database import get_db
+from db.models import Document, User
+from schemas.document import DocumentResponse
+from rag.loader import ingest_pdf
+from api.routes.tasks import get_current_user
 
 router = APIRouter()
 

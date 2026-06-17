@@ -1,10 +1,10 @@
 from langgraph.graph import StateGraph, END
-from backend.agents.state import GraphState
-from backend.agents.planner import planner_node
-from backend.agents.researcher import researcher_node
-from backend.agents.analyst import analyst_node
-from backend.agents.writer import writer_node
-from backend.agents.reviewer import reviewer_node, review_router
+from agents.state import GraphState
+from agents.planner import planner_node
+from agents.researcher import researcher_node
+from agents.analyst import analyst_node
+from agents.writer import writer_node
+from agents.reviewer import reviewer_node, review_router
 
 def build_graph():
     workflow = StateGraph(GraphState)

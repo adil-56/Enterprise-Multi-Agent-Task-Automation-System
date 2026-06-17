@@ -2,10 +2,10 @@ from fastapi import APIRouter, Depends, HTTPException, BackgroundTasks
 from sqlalchemy.orm import Session
 from typing import List
 
-from backend.db.database import get_db
-from backend.db.models import Task, User
-from backend.schemas.task import TaskCreate, TaskResponse, TaskStatusUpdate
-from backend.agents.graph import agent_executor
+from db.database import get_db
+from db.models import Task, User
+from schemas.task import TaskCreate, TaskResponse, TaskStatusUpdate
+from agents.graph import agent_executor
 
 router = APIRouter()
 

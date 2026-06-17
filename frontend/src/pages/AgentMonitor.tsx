@@ -48,15 +48,15 @@ export default function AgentMonitor() {
                 <div key={agent.id} className="flex flex-col items-center group">
                   <div 
                     className={`w-16 h-16 rounded-2xl flex items-center justify-center transition-all duration-500 shadow-lg ${
-                      isActive ? \`\${agent.color} text-white scale-110 shadow-\${agent.color}/40 ring-4 ring-white\` :
+                      isActive ? `${agent.color} text-white scale-110 shadow-${agent.color}/40 ring-4 ring-white` :
                       isPast ? 'bg-slate-800 text-white shadow-slate-800/20' : 
                       'bg-white text-slate-400 border-2 border-slate-200 group-hover:border-slate-300'
                     }`}
                   >
-                    <agent.icon className={\`w-8 h-8 \${isActive ? 'animate-pulse' : ''}\`} />
+                    <agent.icon className={`w-8 h-8 ${isActive ? 'animate-pulse' : ''}`} />
                   </div>
                   <div className="mt-4 text-center">
-                    <h4 className={\`font-semibold \${isActive ? 'text-slate-900' : 'text-slate-500'}\`}>{agent.name}</h4>
+                    <h4 className={`font-semibold ${isActive ? 'text-slate-900' : 'text-slate-500'}`}>{agent.name}</h4>
                     <p className="text-xs text-slate-400 mt-1 uppercase tracking-wider font-medium">
                       {isActive ? 'Processing...' : isPast ? 'Completed' : 'Waiting'}
                     </p>

@@ -1,8 +1,8 @@
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_openai import ChatOpenAI
 from pydantic import BaseModel, Field
-from backend.agents.state import GraphState
-from backend.core.config import settings
+from agents.state import GraphState
+from core.config import settings
 
 class ReviewOutput(BaseModel):
     approved: bool = Field(description="Whether the report meets all quality standards.")

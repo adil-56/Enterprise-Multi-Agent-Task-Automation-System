@@ -2,8 +2,8 @@ from langchain_core.prompts import ChatPromptTemplate
 from langchain_openai import ChatOpenAI
 from pydantic import BaseModel, Field
 from typing import List
-from backend.agents.state import GraphState
-from backend.core.config import settings
+from agents.state import GraphState
+from core.config import settings
 
 class PlanOutput(BaseModel):
     steps: List[str] = Field(description="List of steps to accomplish the user request.")

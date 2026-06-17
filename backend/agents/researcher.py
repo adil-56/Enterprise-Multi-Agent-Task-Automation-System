@@ -1,8 +1,8 @@
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_openai import ChatOpenAI
-from backend.agents.state import GraphState
-from backend.core.config import settings
-from backend.rag.vector_store import get_vector_store
+from agents.state import GraphState
+from core.config import settings
+from rag.vector_store import get_vector_store
 
 def researcher_node(state: GraphState):
     print(f"--- RESEARCHER AGENT for Task {state['task_id']} ---")

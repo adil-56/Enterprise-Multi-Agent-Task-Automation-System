@@ -1,7 +1,7 @@
 from langchain_community.vectorstores import Chroma
 from langchain_openai import OpenAIEmbeddings
 import chromadb
-from backend.core.config import settings
+from core.config import settings
 
 def get_chroma_client():
     return chromadb.HttpClient(host=settings.CHROMA_HOST, port=settings.CHROMA_PORT)

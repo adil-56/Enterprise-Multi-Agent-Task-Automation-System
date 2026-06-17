@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from backend.db.database import Base, engine
-from backend.api.routes import tasks, documents
+from db.database import Base, engine
+from api.routes import tasks, documents
 
 # Initialize database tables
 Base.metadata.create_all(bind=engine)
